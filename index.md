@@ -21,4 +21,5 @@ A: No. All documents and reading progress are stored locally on your device.
 
 ## Privacy Policy
 
+
 djvu-reader does not collect, store, or share any personal data. All documents and reading progress remain on your device. We do not use any third-party analytics or tracking services.
